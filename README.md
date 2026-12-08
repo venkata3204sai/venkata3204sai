@@ -1,31 +1,22 @@
-# 👋 Hi, I'm Chandra Venkata Sai Sarika
+  # 👋 Hi, I'm Chandra Venkata Sai Sarika
 
-- Master's student in **Computer Science, specialising in AI & Machine Learning** at **Blekinge Institute of Technology (BTH)**, Karlskrona
-- Bachelor's graduate of an international dual-degree program between **JNTU Kakinada** and **BTH**
-- Originally from India | Based in Sweden
-- Interested in deep learning, applied ML systems, and building things that solve real problems
+  - Master's student in **Computer Science (AI & Machine Learning)** at **Blekinge Institute of Technology (BTH)**, Karlskrona
+  - BSc in Computer Science and Engineering (2026), a dual degree between **JNTU Kakinada** and **BTH**
+  - Originally from India | Based in Sweden
+  - Interested in deep learning, applied ML systems, and building things that solve real problems
 
-## About Me
-I am a Computer Science graduate who prefers to understand a problem before moving to a solution.
-I work in a structured and thoughtful way, asking questions to find effective approaches.
-I am comfortable working both independently and in teams, and I take responsibility for completing my tasks while supporting others when needed.
-I am consistently learning and find strong motivation in solving real, practical problems.
+  ## What I'm working on
+  - **Research:** first-author paper at STAG 2026 (Eurographics) on reconstructing 3D roof shapes of buildings
+    from simple block models, without LiDAR or aerial imagery. [Code](https://github.com/venkata3204sai/LoD1-to-LoD2-roof-reconstruction) · [Video](https://youtu.be/I_irHPIeLes)
+  - **Local LLMs:** tools that run language models on my own machine with Ollama, such as a data assistant that
+    answers questions about a dataset by writing and safely running Pandas code
+  - **Next:** [Check out my repos](https://github.com/venkata3204sai?tab=repositories)
 
-## University Projects & Labs
+  ## University Projects & Labs
+  I also upload course assignments, lab work and small experiments here. They're a record of what I'm learning.
 
-I frequently upload:
+  ## Connect With Me
+  - Email: *venkatasai3204@gmail.com*
+  - LinkedIn: [www.linkedin.com/in/venkata3204sai](https://www.linkedin.com/in/venkata3204sai)
 
-- Course assignments  
-- Lab work  
-- Small learning projects  
-- Experiments from different subjects  
-
-As I grow, this space will include more projects.
-
-## Connect With Me
-
-- Email: *venkatasai3204@gmail.com*  
-- LinkedIn: [www.linkedin.com/in/venkata3204sai](https://www.linkedin.com/in/venkata3204sai)
-
-### Thanks for visiting my profile!  
-I'm continuously learning and improving — feel free to explore my repositories.
+  Feel free to explore my repositories or reach out!
